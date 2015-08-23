@@ -184,7 +184,7 @@ The typeof operator is an unary operator which return the type of the used varia
     typeof null // object
 ```
 
-## 4. Operators
+## 3. Operators
 ### Mathematical
 ```javascript
     var a = 5;
@@ -254,3 +254,32 @@ The increment/decrement operator is represented by a ++/-- before or after the v
 ```
 
 The difference between ++a and a++ is that the prefixed form first increments the value and then uses it, and the postfixed form first uses the value and then increments it..
+
+## 4. Program flow
+
+Usually a JavaScript program runs top down.
+
+```javascript
+// The program goes from top to down, first i = 5, then
+var i = 5;
+i++;
+console.log(i); //6
+```
+As many other programming languages JavaScript has control structures, that modify the flow of the application.
+
+### a. If statements
+An if-else statement allows you to take decision based on the state of the current data.
+
+```javascript
+/**
+* A simple program that flips a coin and writes to console heads or tail.
+*
+* Math.random() - returns a random value between 0 and 1(exclusive)
+**/
+var flip = Math.floor(Math.random() * 10) + 1;
+if (flip > 5) {
+   console.log("Tails");
+} else {
+   console.log("Heads");
+}
+```
