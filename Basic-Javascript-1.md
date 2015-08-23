@@ -391,3 +391,18 @@ for (var x in person) {
     console.log(person[x]);
 }
 ```
+
+### d. Break statements
+You can exit the first available loop with a break command
+
+```javascript
+for (var i = 0; i < 5; i++) {
+    var j = 0;
+    while (true) {
+        j ++;
+        if (j == 1) {
+            break; // exists the while;
+        }
+    }
+}
+```
