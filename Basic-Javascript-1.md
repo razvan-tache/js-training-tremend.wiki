@@ -378,3 +378,16 @@ for (;;) {
         break;
 } 
 ```
+
+Another cousin of the for loop is the for in loop that allows you to iterate over an object properties.
+```javascript
+var person = {
+    firstName:"Razvan", 
+    lastName:"Tache",
+    age:22
+}; 
+
+for (var x in person) {
+    console.log(person[x]);
+}
+```
