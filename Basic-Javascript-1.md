@@ -275,6 +275,7 @@ An if-else statement allows you to take decision based on the state of the curre
 * A simple program that flips a coin and writes to console heads or tail.
 *
 * Math.random() - returns a random value between 0 and 1(exclusive)
+* Math.floor() - returns the largest integer less than or equal to a given number
 **/
 var flip = Math.floor(Math.random() * 10) + 1;
 if (flip > 5) {
