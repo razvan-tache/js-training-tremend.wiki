@@ -406,3 +406,15 @@ for (var i = 0; i < 5; i++) {
     }
 }
 ```
+
+### e. Continue statements
+You can ignore a cycle in a loop with the continue statement.
+
+```javascript
+for (var i = 0; i < 5; i++) {
+    if (i == 3)
+        continue;
+        
+    console.log(i); // will skip 3
+}
+```
