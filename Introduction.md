@@ -14,6 +14,6 @@ Understanding javascript as a front-end developer would provide an aditional lay
 This isn't a "much ado about nothing type of course", at the end of the training you should be capable of building simple js applications and libraries, reading what other persons have written, and also understand the source code of some libraries as Jquery.
 
 Examples of projects built with javascript:
-* [Schachenmayr Sock configurator](http://www.schachenmayr.com/);
-* [Simple slot game];
-* [Conways Game of life];
+* [Schachenmayr Sock configurator](http://de.schachenmayr.com/tips-tricks/regia-interaktiver-sockenlehrgang);
+* [Simple slot game](http://jsfiddle.net/redddragon/xtqqu9fc/);
+* [Conways Game of life](http://jsfiddle.net/redddragon/shdwa9eq/);
