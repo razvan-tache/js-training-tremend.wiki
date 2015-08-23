@@ -283,3 +283,98 @@ if (flip > 5) {
    console.log("Heads");
 }
 ```
+
+### b. While loops / do-while loops
+In a program you can execute a piece of code multiple times.
+Lets try to count from 1 to 5 in 3 different ways;
+
+```javascript
+/**
+* The no looping way:
+**/
+console.log(1);
+console.log(2);
+console.log(3);
+console.log(4);
+console.log(5);
+
+/**
+* Using a while loop
+**/
+
+var i = 1;
+while (i <= 5) {
+   console.log("Counting" + i);
+   i++;
+}
+
+/**
+* The ugly brother of the while loop: do while
+**/
+var i = 1;
+do {
+    console.log("Counting" + i);
+    i++;
+} while (i <= 5);
+// There are problems with this code, can you identify what?
+// Hint: what if i starts as 6.
+```
+
+### c. For loops
+The most common looping construct is the 'for' one.
+
+At the core the for loop is similar to a while loop. A for loop has 3 sections:
+1. The initialization zone: sets a variable before the loop starts (var i = 1)
+2. The condition zone: defines the condition for the loop to run (i <= 5)
+3. The modification zone: increases a value (i++) each time the code block in the loop has been executed;
+
+```javascript
+for (var i = 1; i <= 5; i++) {
+    console.log("Counting" + i);
+}
+```
+Some/all zones can be empty:
+
+```javascript
+/**
+* An example without the declaring zone
+**/
+var i = 1;
+for (; i <= 5; i++) {
+    console.log("Counting" + i);
+} 
+```
+
+```javascript
+/**
+* An example without the condtional zone
+**/
+for (var i = 1;; i++) {
+    console.log("Counting" + i);
+    if (i > 5) 
+        break;
+} 
+```
+
+```javascript
+/**
+* An example without the modification zone
+**/
+for (var i = 1; i <= 5;) {
+    console.log("Counting" + i);
+    i++;
+} 
+```
+
+```javascript
+/**
+* An example without all the zone
+**/
+var i = 1;
+for (;;) {
+    console.log("Counting" + i);
+    i++;
+    if (i > 5)
+        break;
+} 
+```
