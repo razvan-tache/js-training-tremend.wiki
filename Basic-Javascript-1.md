@@ -418,3 +418,10 @@ for (var i = 0; i < 5; i++) {
     console.log(i); // will skip 3
 }
 ```
+
+### f. Variable scope
+In JavaScript, scope is the set of variables, objects, and functions you have access to in a certain place.
+
+JavaScript has function scope: The scope changes inside functions.
+
+More about this in the functions chapter.
