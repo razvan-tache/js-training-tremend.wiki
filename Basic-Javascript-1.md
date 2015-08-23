@@ -10,8 +10,10 @@ Javascript is a programming language used mostly on the front-end of application
 * Allows DOM Manipulation
 * It is a scripting language at the browser lever
 * Support for javascript is easy to find.
+
 ### 3. How can it help the frontend?
 Understanding javascript as a front-end developer would provide an aditional layer of knowledge at the client level. It will enhance your front-end skills and your thinking to better match the one of the backend developer.
+
 ### 4. Examples:
 This isn't a "much ado about nothing type of course", at the end of the training you should be capable of building simple js applications and libraries, reading what other persons have written, and also understand the source code of some libraries as Jquery.
 
