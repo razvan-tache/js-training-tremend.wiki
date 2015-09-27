@@ -4,7 +4,7 @@ Javascript is a programming language used mostly on the front-end of application
 * It's fast
 * It's easy to use and easy to learn
 * Allows DOM Manipulation
-* It is a scripting language at the browser lever
+* It is a scripting language at the browser level
 * Support for javascript is easy to find.
 
 ### How can it help the frontend?
