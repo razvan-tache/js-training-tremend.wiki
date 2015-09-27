@@ -6,6 +6,9 @@ The transfer of information in most programming languages is by variables.
 ```javascript
 // The declaration of a String variable called name
 var name;
+
+// ES 6 Compliant:
+let name; // The var has limited scope in the block 
 ```
 ### Introduction to dynamic types
 Javascript is a loosely typed language. This basically means that javascript doesn't care about what kind of information does the variable contains until runtime.
