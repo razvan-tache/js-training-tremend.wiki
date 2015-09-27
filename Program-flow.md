@@ -130,7 +130,13 @@ var person = {
 }; 
 
 for (var x in person) {
-    console.log(person[x]);
+    console.log(person[x]);  // x : 'firstName', 'lastName', 'age'
+}
+
+// ES 6 introduces the for ... of:
+
+for (var x in person) {
+    console.log(x);  // x: 'Razvan', 'Tache', 22
 }
 ```
 
