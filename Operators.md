@@ -17,8 +17,8 @@
         ! - logical not - true if false
         == equal - true if both equal
         === identical - true if both identical
-        !== not equal - true if not equal
-        !=== not identical - true if not identic
+        != not equal - true if not equal
+        !== not identical - true if not identical
     */
     
     console.log(true && true); // true
