@@ -135,7 +135,7 @@ for (var x in person) {
 
 // ES 6 introduces the for ... of:
 
-for (var x in person) {
+for (var x of person) {
     console.log(x);  // x: 'Razvan', 'Tache', 22
 }
 ```
