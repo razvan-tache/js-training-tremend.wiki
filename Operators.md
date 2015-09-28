@@ -12,8 +12,8 @@
 ### Boolean
 ```javascript
     /*
-        || - logical AND - true if both true
-        && - logical OR -  true if one true
+        && - logical AND - true if both true
+        || - logical OR -  true if one true
         ! - logical not - true if false
         == equal - true if both equal
         === identical - true if both identical
