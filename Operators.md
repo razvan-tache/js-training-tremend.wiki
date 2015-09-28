@@ -67,3 +67,10 @@ The increment/decrement operator is represented by a ++/-- before or after the v
 ```
 
 The difference between ++a and a++ is that the prefixed form first increments the value and then uses it, and the postfixed form first uses the value and then increments it.
+
+```javascript
+    var a = 5;
+
+    b = a++; // b = 5, a = 6 - first b takes the value of a, then a is incremented
+    b = ++a; // b = 7, a = 7 - first a is incremented and then the value is passed to b
+```
