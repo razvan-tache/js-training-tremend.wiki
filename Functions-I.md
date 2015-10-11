@@ -35,7 +35,8 @@ sum(1, 2);
 ### The function literal
 
 The function literal represents the whole function and is composed of:
-1. The 'function' keyword **bold** this
+
+1. The **'function'** keyword
 2. The name of the function (optional)
 3. The input parameters, which define the input of the function, and also the environment in which the function runs
 4. The function body, which contains the code to execute
