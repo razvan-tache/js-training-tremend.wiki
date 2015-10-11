@@ -91,7 +91,7 @@ eg.
 
 When an object is passed by refference, it means that internally, a copy of the location is sent, and the function can access directly the same object passed as parameter.
 
-```
+```javascript
 /*
 * Example of sending parameters as value.
 * 
@@ -252,7 +252,7 @@ function sum(a, b) {
 One of the most awesome features in javascript is that 'function' is actually a variable type. This means that you can assign a function to a variable or just plainly use it (the most common case). This function are usually called annonymous functions, because you don't need to name them.
 
 
-```
+```javascript
 /**
  * Example 1: Assign an anonymous function to a variable.
  *
