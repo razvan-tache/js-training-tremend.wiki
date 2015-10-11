@@ -6,4 +6,5 @@
     * [[Variables|Variables]]
     * [[Operators|Operators]]
     * [[Program flow|Program flow]]
+    * [[Functions I|Functions I]]
 * [[Resources|resources]]
