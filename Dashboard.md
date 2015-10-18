@@ -87,7 +87,7 @@ You can further enhance the Dashboard application by implementing these bonus ta
 * Code refactor:
   * Move logic to functions
   * Use comments for unclear chunks of code
-  * Document each functions
+  * Document each function
 * Style the dashboard application
 
 ## Notes
