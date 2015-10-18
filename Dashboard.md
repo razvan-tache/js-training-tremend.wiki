@@ -8,7 +8,7 @@ The "Dashboard" project aims to help the trainees better understand the JavaScri
 
 The tasks for the dashboard project are as following:
 
-### Version
+### Version 1
 #### Task description
 * Display every item in the items array:
   * Display the item id
