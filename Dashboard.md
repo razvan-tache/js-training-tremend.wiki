@@ -80,6 +80,33 @@ To set an attribute to an element you can use element.setAttribute.
 #### Suggestions
 * You should use as many functions as possible to better structure your code
 
+### Version 4
+#### Task description
+1. Add a new tag button:
+	1. On click:
+		1. button dissapears
+		2. A new input shows up (role = tag name)
+		3. Save button appears
+			1. On click
+				1. Find if the tag exists:
+					1. If found return the tag object
+					2. Else create a new tag object and return it
+				2. The input + button will dissapear
+				3. The "Add a new tag button" reappears as the last element in the list.
+
+2. Add to collection
+  1. Be creative
+  
+#### Restrictions
+* Use of libraries, frameworks is prohibited
+* This task should be implemented using:
+  * Chapters (1 to 5)
+  * Your creativity
+* The nesting of the item data should be visible
+
+#### Suggestions
+* You should use as many functions as possible to better structure your code
+* In the function callback the 'this' object will point to the element that triggered by event.
 ## Bonus
 
 You can further enhance the Dashboard application by implementing these bonus tasks:
